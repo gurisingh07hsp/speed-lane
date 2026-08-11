@@ -5,18 +5,19 @@ import HowItWorksSection from "@/components/Howitworkssection";
 import Navbar from "@/components/Navbar";
 import TestimonialSection from "@/components/Testimonialsection";
 import WhyRent from "@/components/WhyRent";
-import Image from "next/image";
+import CtaSection from "@/components/CtaSection";
 
 export default function Home() {
   return (
     <div>
-      <Navbar/>
-      <HeroSection/>
-      <WhyRent/>
-      <CarListingSection/>
-      <HowItWorksSection/>
-      <TestimonialSection/>
-      <Footer/>
+      <Navbar />
+      <HeroSection />
+      <WhyRent />
+      <HowItWorksSection />
+      <CarListingSection />
+      <TestimonialSection />
+      <CtaSection />
+      <Footer />
     </div>
   );
 }

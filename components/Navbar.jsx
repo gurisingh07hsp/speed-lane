@@ -6,11 +6,9 @@ import { Menu, X } from "lucide-react";
 
 const navLinks = [
   { label: "Home", href: "/" },
-  { label: "Our Fleet", href: "/" },
-  { label: "Pricing", href: "/" },
-  { label: "Services", href: "/" },
-  { label: "Reviews", href: "/" },
-  { label: "Contact Us", href: "/" },
+  { label: "Our Cars", href: "/our-cars" },
+  { label: "About", href: "/about" },
+  { label: "Contact", href: "/contact" },
 ];
 
 const Navbar = () => {

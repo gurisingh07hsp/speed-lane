@@ -1,20 +1,29 @@
+import Link from "next/link";
+
 const linkColumns = [
   {
     title: "Quick Links",
-    links: ["FAQ", "Privacy Policy", "Terms & Conditions", "Contact Us"],
-  },
-  {
-    title: "Customer Support",
     links: [
-      "24/7 Assistance",
-      "Roadside Help",
-      "Insurance & Protection",
-      "Booking & Cancellation",
+      { label: "Our Cars", href: "/our-cars" },
+      { label: "Privacy Policy", href: "/privacy-policy" },
+      { label: "Contact Us", href: "/contact" },
     ],
   },
   {
     title: "Company",
-    links: ["About Us", "Blog", "Careers", "Legal"],
+    links: [
+      { label: "About Us", href: "/about" },
+      { label: "Contact", href: "/contact" },
+      { label: "Privacy Policy", href: "/privacy-policy" },
+    ],
+  },
+  {
+    title: "Support",
+    links: [
+      { label: "24/7 Assistance", href: "/contact" },
+      { label: "Roadside Help", href: "/contact" },
+      { label: "Booking Help", href: "/contact" },
+    ],
   },
 ];
 
@@ -82,13 +91,13 @@ export default function Footer() {
                 </h3>
                 <ul className="mt-4 space-y-3">
                   {col.links.map((link) => (
-                    <li key={link}>
-                      <a
-                        href="#"
+                    <li key={link.label}>
+                      <Link
+                        href={link.href}
                         className="text-sm text-gray-500 transition hover:text-gray-900"
                       >
-                        {link}
-                      </a>
+                        {link.label}
+                      </Link>
                     </li>
                   ))}
                 </ul>
