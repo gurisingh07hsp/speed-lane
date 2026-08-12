@@ -64,7 +64,9 @@ export default function AboutPage() {
             </p>
           </div>
 
-          <div className="mt-10 h-72 w-full rounded-md bg-gray-300 md:h-96" />
+          <div className="mt-10 h-72 w-full rounded-md md:h-150">
+            <img src={'/about-hero.jpg'} alt="Hero Image" className="w-full h-full"/>
+          </div>
         </div>
       </section>
 

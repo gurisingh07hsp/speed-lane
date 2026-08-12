@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function HeroSection() {
   return (
     <section className="w-full bg-white px-6 py-10 md:px-10 md:py-14">
@@ -8,7 +10,9 @@ export default function HeroSection() {
             Seamless Affordable and Reliable Car Rentals for Your Journey!
           </h1>
 
-          <div className="mt-6 h-56 w-full rounded-md bg-gray-300" />
+          <div className="mt-6 h-56 w-full rounded-md">
+            <img src={'/hero.jpg'} alt="Hero Image" className="w-full h-full"/>
+          </div>
 
           <div className="mt-5 flex items-center gap-2">
             <span className="text-base font-semibold text-gray-900">
@@ -68,7 +72,9 @@ export default function HeroSection() {
             </div>
           </div>
 
-          <div className="mt-8 h-96 w-full rounded-md bg-gray-300 lg:h-105" />
+          <div className="mt-8 h-96 w-full rounded-md lg:h-180" >
+             <img src={'/hero.jpg'} alt="Hero Image" className="w-full h-full"/>
+          </div>
         </div>
       </div>
     </section>
